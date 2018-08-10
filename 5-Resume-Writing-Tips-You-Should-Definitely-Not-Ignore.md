@@ -1,0 +1,15 @@
+<p>Finding the right job and landing it is something that everybody wants to do &ndash; and for a good reason. A job that you want is so much better than a job that simply pays as when you are doing what you love, you wouldn&rsquo;t even see it as a job.</p>
+<p style="text-align: center;"><img class="" src="https://acewebcontent.azureedge.net/blogs/blog-examprep-041015-header.jpg" alt="Image result for Resume Writing Tips" width="531" height="279" /></p>
+<p>With that said, in order to land that perfect career, you will need to accomplish a couple of requirements and one of them is your resume. To some people, <a href="https://www.careersbydesign.ca/">resume writing</a> is a dreaded task due to the extreme stakes lying on it. However, with the right tips and knowledge, you should be able to write a good resume that can definitely propel you to where you want to be.</p>
+<p><strong>Try to Quantify</strong></p>
+<p>First and foremost, in order to give your employers a better grasp of your achievements and accomplishments make sure you quantify them. More than explaining what do you do and what have you accomplished, be sure to give them a number to back everything up.</p>
+<p>For example, instead of saying that you are a published writer, specifically say how many times you have been published. This lets your employers get a glimpse of where you have been to and how consistently do you perform.</p>
+<p><strong>Arrange your content well</strong></p>
+<p>Arranging does not mean having all your content chronologically correct; arranging means having the most relevant and impressive information first before the rather small achievements. By putting your best bets first, you resume can start strong and create a good impression among your employers regarding your quality.</p>
+<p><strong>Use Effective Titles</strong></p>
+<p>&ldquo;Use Effective Titles&rdquo; is actually a perfect example of what this tip is trying to say. You see, instead of saying &ldquo;make your titles more flowery,&rdquo; the phrase that was used is much more professional and a whole lot more respectable to read.</p>
+<p>This can be applied to your job titles where you can turn a lousy &ldquo;call center agent&rdquo; into an &ldquo;advanced customer service specialist.&rdquo;</p>
+<p><strong>Don&rsquo;t hesitate to consult or use templates</strong></p>
+<p>You are never alone in making your resume. Believe it or not, there are a lot of people out there who wouldn&rsquo;t mind helping someone like you create something as important as a resume. From templates to career coaching, all you really have to do is reach out.</p>
+<p><strong>Align your goals with the company&rsquo;s</strong></p>
+<p>Finally, in order to showcase yourself as a perfect fit to the company you are applying to, be sure to align your goals and vision to the same core principles the company is running on.</p>
